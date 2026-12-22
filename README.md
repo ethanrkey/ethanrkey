@@ -1,7 +1,7 @@
 # Hi 👋 I’m Ethan Key
 - I graduated with a Bachelor's degree in Computer Science from Boston University in May 2026
 - I'm currently a Software Engineer working for Raytheon in Fort Wayne, IN
-- My main interests are full stack application development, distributed systems, and AI
+- My main interests are full stack application development, distributed systems, and agentic programming
 - I am currently working on a budgeting web/iOS app called Key Budget, the web app is live at keybudget.app, and the iOS app is in TestFlight currently
 - Feel free to reach out with any inquiries: networking, business ideas, or anything else!
 <!---
